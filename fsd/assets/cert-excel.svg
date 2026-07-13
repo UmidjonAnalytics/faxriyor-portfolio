@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <rect width="800" height="560" fill="#EDEEEC"/>
+  <rect x="24" y="24" width="752" height="512" fill="#F6F6F3" stroke="#181A1B" stroke-width="2"/>
+  <rect x="44" y="44" width="712" height="472" fill="none" stroke="#D2D4CF" stroke-width="1"/>
+  <text x="72" y="108" font-family="'IBM Plex Mono', monospace" font-size="18" letter-spacing="3" fill="#5E6366">CERTIFICATE OF COMPLETION</text>
+  <line x1="72" y1="128" x2="300" y2="128" stroke="#2A54E4" stroke-width="3"/>
+  <text x="72" y="250" font-family="'Space Grotesk', sans-serif" font-size="46" font-weight="700" fill="#181A1B">Excel for Analytics</text>
+  <text x="72" y="300" font-family="'IBM Plex Sans', sans-serif" font-size="24" fill="#5E6366">Issued by BUSINESS ACADEMY</text>
+  <text x="72" y="470" font-family="'IBM Plex Mono', monospace" font-size="18" fill="#181A1B">Faxriyor Ochilov</text>
+  <text x="72" y="496" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#5E6366">Awarded 2023</text>
+  <g transform="translate(660,420)">
+    <circle r="52" fill="none" stroke="#E8A23D" stroke-width="3"/>
+    <circle r="40" fill="none" stroke="#E8A23D" stroke-width="1.5"/>
+    <path d="M-14 4 L-4 14 L16 -10" fill="none" stroke="#2A54E4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

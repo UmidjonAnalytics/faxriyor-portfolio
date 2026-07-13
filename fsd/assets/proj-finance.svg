@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#E9EAE6"/>
+  <g stroke="#D6D8D2" stroke-width="1">
+    <path d="M80 120 H740 M80 200 H740 M80 280 H740 M80 360 H740"/>
+  </g>
+  <path d="M80 60 V420 M80 420 H740" stroke="#9A9E9B" stroke-width="1.6" fill="none"/>
+  <path d="M90 360 L190 330 L290 340 L390 280 L490 250 L590 190 L690 160 L690 420 L90 420 Z"
+    fill="#2A54E4" fill-opacity="0.16"/>
+  <polyline points="90,360 190,330 290,340 390,280 490,250 590,190 690,160"
+    fill="none" stroke="#2A54E4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#E8A23D">
+    <rect x="120" y="386" width="24" height="34"/>
+    <rect x="240" y="378" width="24" height="42"/>
+    <rect x="360" y="360" width="24" height="60"/>
+    <rect x="480" y="352" width="24" height="68"/>
+    <rect x="600" y="336" width="24" height="84"/>
+  </g>
+  <text x="80" y="45" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#5E6366">kpi_report · gross_margin %</text>
+</svg>

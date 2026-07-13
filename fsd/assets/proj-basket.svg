@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#E9EAE6"/>
+  <g stroke="#D6D8D2" stroke-width="1">
+    <path d="M80 120 H740 M80 200 H740 M80 280 H740 M80 360 H740"/>
+    <path d="M220 60 V420 M360 60 V420 M500 60 V420 M640 60 V420"/>
+  </g>
+  <path d="M80 60 V420 M80 420 H740" stroke="#9A9E9B" stroke-width="1.6" fill="none"/>
+  <g stroke="#B8BBB6" stroke-width="1.2">
+    <line x1="250" y1="180" x2="430" y2="150"/>
+    <line x1="430" y1="150" x2="560" y2="280"/>
+    <line x1="250" y1="180" x2="330" y2="330"/>
+    <line x1="560" y1="280" x2="640" y2="200"/>
+    <line x1="330" y1="330" x2="500" y2="360"/>
+  </g>
+  <g fill="#2A54E4">
+    <circle cx="250" cy="180" r="14"/>
+    <circle cx="330" cy="330" r="10"/>
+    <circle cx="560" cy="280" r="16"/>
+    <circle cx="500" cy="360" r="9"/>
+    <circle cx="640" cy="200" r="11"/>
+  </g>
+  <circle cx="430" cy="150" r="20" fill="#E8A23D"/>
+  <text x="80" y="45" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#5E6366">association_rules · lift &gt; 1.4</text>
+</svg>
